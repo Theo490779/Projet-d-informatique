@@ -1,0 +1,16 @@
+# Build and executable
+main.exe
+*.o
+*.obj
+*.exe
+
+# Binary save and logs
+save.bin
+log.txt
+
+# VS Code settings
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
